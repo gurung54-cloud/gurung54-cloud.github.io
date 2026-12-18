@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anjan Gurung</title>
+  <meta name="description" content="Anjan Gurung, Computer Science student at Rowan University.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#beyond">Beyond class</a>
+    <a href="#skills">Skills</a>
+    <a href="article.html">Article</a>
+  </nav>
+
+  <header id="about">
+    <h1>Anjan Gurung</h1>
+    <p class="tagline">Computer Science at Rowan University · Class of 2028</p>
+
+    <p>I'm a Computer Science student at Rowan University in Glassboro, New Jersey. I'm from Nepal and came to the US as an international student. Before Rowan, I worked in Kathmandu at a front desk, in an online store, and behind a café counter, and I did the design and social media work for those businesses myself.</p>
+    <p>I like computer science because you can do a lot of cool things with it: build things, and also take them apart to see how they work. This semester my security labs got me most interested in cryptography, especially how the locks that protect our data will hold up once quantum computers arrive.</p>
+    <p>Next, I want to get into research. I'm looking for an undergraduate research spot in a lab working on security or cryptography, where I can be more active and learn how real research is done.</p>
+
+    <p class="links">
+      <a href="mailto:gurung54@rowan.edu">gurung54@rowan.edu</a>
+      <a href="https://github.com/gurung54-cloud">GitHub</a>
+      <a href="https://www.linkedin.com/in/anjan-gurung">LinkedIn</a>
+      <a href="resume.pdf">Resume (PDF)</a>
+    </p>
+
+    <a class="feature" href="article.html">
+      <span class="kicker">Opinion article</span>
+      <strong>We should switch to post-quantum cryptography now</strong>
+      <span>Quantum computers could break today's encryption, and the risk is already here, so we should switch now, even though some of the new locks have already been broken.</span>
+    </a>
+  </header>
+
+  <section id="work">
+    <h2>Selected work</h2>
+
+    <div class="project">
+      <h3>Recovering a hidden message with OpenSSL</h3>
+      <div class="meta">Applied Cryptography Lab · Rowan University · Fall 2026 · OpenSSL 3.5, WSL Ubuntu</div>
+      <dl>
+        <dt>The question</dt>
+        <dd>I was given my own challenge set and had to work through it using only the OpenSSL command line: check data with a SHA-256 hash, decrypt a file encrypted with AES, and encrypt a message with RSA.</dd>
+        <dt>What was hard</dt>
+        <dd>My first tries didn't work because I typed the wrong command. In OpenSSL, one wrong option means you get an error or garbage output instead of the answer.</dd>
+        <dt>What I did</dt>
+        <dd>I set up a Linux environment with WSL Ubuntu on my Windows laptop instead of using a remote terminal, so I could run every OpenSSL command myself and see exactly what each flag changed. When something failed, I went back, checked the command, and fixed it until each step gave the right result.</dd>
+      </dl>
+    </div>
+
+    <div class="project">
+      <h3>A small network I monitored and defended</h3>
+      <div class="meta">Network Security Monitoring and Defense Lab · Rowan University · Fall 2026 · VirtualBox, Ubuntu Server</div>
+      <dl>
+        <dt>The question</dt>
+        <dd>How do you watch a small network for attacks and defend it? I built three Ubuntu Server machines (a web server, a database server, and a log server) and connected them in VirtualBox.</dd>
+        <dt>What was hard</dt>
+        <dd>All three servers had to run at the same time on one laptop with about 8 GB of RAM. My computer froze and slowed down a lot, and I ran into many errors, so the lab took me much longer than I expected.</dd>
+        <dt>What I did</dt>
+        <dd>I worked through the errors one by one until the three servers ran together. It taught me that security work is a lot of patience: watching what the system does, reading the error, and fixing one problem at a time. Next time I'd plan memory for each machine before starting.</dd>
+      </dl>
+    </div>
+
+    <div class="project">
+      <h3>Online course videos for Rowan Online Learning</h3>
+      <div class="meta">Summer Student Digital Media Assistant · Rowan University · May–Sep 2025 · Adobe Premiere Pro, Photoshop</div>
+      <dl>
+        <dt>The question</dt>
+        <dd>How do you turn raw lecture footage into course videos that students can actually follow, while matching Rowan's branding and accessibility standards?</dd>
+        <dt>What was hard</dt>
+        <dd>Each video had to meet branding and accessibility rules, not just look good. I had to check graphics and slides for visual consistency and accessibility before anything was finished.</dd>
+        <dt>What I did</dt>
+        <dd>I trimmed raw footage, added transitions and Rowan branding, cleaned up audio with podcast audio software, and reviewed graphics and presentation materials. I managed the production equipment and worked with the media team to deliver the finished learning content.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="beyond">
+    <h2>Beyond class</h2>
+    <p>Before I studied computer science, I taught myself design to help small businesses in Kathmandu. At an online store and a training center, I made logos, promotional posts, captions, and online ads, and I handled orders and customer messages. In 2025 I also completed LinkedIn Learning's Adobe Premiere Pro Essential Training on my own time.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills &amp; background</h2>
+    <ul class="plain">
+      <li><strong>Security &amp; systems:</strong> OpenSSL (SHA-256, AES, RSA), Linux on WSL Ubuntu, VirtualBox, Ubuntu Server (used in my Rowan security labs)</li>
+      <li><strong>Design &amp; media:</strong> Adobe Premiere Pro, Photoshop, Adobe Creative Cloud (used at Rowan Online Learning and for business branding)</li>
+      <li><strong>Tools:</strong> Microsoft Excel, Word, PowerPoint; computer troubleshooting</li>
+      <li><strong>Programming:</strong> Java (Data Structures and Algorithms)</li>
+      <li><strong>Education:</strong> B.S. Computer Science, Rowan University, expected May 2028 · GPA 3.73 · Dean's List, Spring 2025</li>
+      <li><strong>Background:</strong> Work experience in Kathmandu, Nepal, in office administration, online retail, and customer service (2021–2024)</li>
+    </ul>
+  </section>
+
+  <footer>
+    Anjan Gurung · <a href="mailto:gurung54@rowan.edu">gurung54@rowan.edu</a> · <a href="https://github.com/gurung54-cloud">GitHub</a>
+  </footer>
+
+</div>
+</body>
+</html>
